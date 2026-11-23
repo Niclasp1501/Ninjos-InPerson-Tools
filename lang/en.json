@@ -301,7 +301,7 @@
   "INPERSON.Displays.TestCover": "Show the cover",
   "INPERSON.Displays.TestCoverHint": "Shows the cover here for a few seconds. A click or a key ends it.",
   "INPERSON.SceneField.Choose": "Choose a scene",
-  "INPERSON.SceneField.Empty": "None — drag a scene here from the sidebar to set one",
+  "INPERSON.SceneField.Empty": "None. Drag a scene here from the sidebar to set one",
   "INPERSON.SceneField.Filter": "Type a name to filter…",
   "INPERSON.SceneField.NotAScene": "That was not a scene. Only entries from the scene sidebar can be dropped here.",
   "INPERSON.SceneField.NotItself": "A scene cannot be its own companion.",
@@ -333,9 +333,9 @@
   "INPERSON.TradeSettings.ItemPiles": "Item Piles is active. Turn its trade button off, or two will sit side by side.",
   "INPERSON.Willkommen.Setting": "Welcome window",
   "INPERSON.Willkommen.Einleitung": "Tools for groups playing around one table. Player tablets stop downloading battlemaps, two displays can be steered separately, and portrait maps lie down flat.",
-  "INPERSON.Willkommen.Punkt1": "<strong>Table mode</strong> — keeps map downloads off the players' devices. Measured: one \"preload scene\" transferred 58.86 MB, and 0.00 MB with table mode on.",
-  "INPERSON.Willkommen.Punkt2": "<strong>Scene displays</strong> — two display accounts with separate jobs: one follows every scene, one can be pinned. Plus burn-in protection for the television.",
-  "INPERSON.Willkommen.Punkt3": "<strong>On the character sheet</strong> — together with Sheet Only, the date, time and weather appear where there is otherwise no interface left.",
+  "INPERSON.Willkommen.Punkt1": "<strong>Table mode:</strong> keeps map downloads off the players' devices. Measured: one \"preload scene\" transferred 58.86 MB, and 0.00 MB with table mode on.",
+  "INPERSON.Willkommen.Punkt2": "<strong>Scene displays:</strong> two display accounts with separate jobs: one follows every scene, one can be pinned. Plus burn-in protection for the television.",
+  "INPERSON.Willkommen.Punkt3": "<strong>On the character sheet:</strong> together with Sheet Only, the date, time and weather appear where there is otherwise no interface left.",
   "INPERSON.Willkommen.Start": "To begin: <strong>Shift+T</strong> opens the control panel with the master switch. Everything else lives in the module settings under \"Table Mode\" and \"Scene Displays\".",
   "INPERSON.Willkommen.Nie": "Don't show again",
   "INPERSON.Willkommen.Spaeter": "Later",
@@ -472,8 +472,8 @@
   "INPERSON.Clock.Motion.Always": "Always move",
   "INPERSON.Clock.Motion.Never": "Never move",
   "INPERSON.Trade.Moved.Title": "The trade has moved",
-  "INPERSON.Trade.Moved.Text": "Trading between two people now lives in <strong>Ninjo's DnD Shops &amp; Trade</strong> — on the same table it uses for trading with merchants. Once that module is installed and enabled, this button opens it.",
+  "INPERSON.Trade.Moved.Text": "Trading between two people now lives in <strong>Ninjo's DnD Shops &amp; Trade</strong>, on the same table it uses for trading with merchants. Once that module is installed and enabled, this button opens it.",
   "INPERSON.Trade.Moved.Ok": "Understood",
   "INPERSON.TradeSettings.Moved": "The trade itself runs through Ninjo's DnD Shops & Trade. Everything else is set there.",
-  "INPERSON.TradeSettings.MovedMissing": "The trade itself lives in Ninjo's DnD Shops & Trade — that module is not enabled right now. The button will only say where the function went."
+  "INPERSON.TradeSettings.MovedMissing": "The trade itself lives in Ninjo's DnD Shops & Trade, and that module is not enabled right now. The button will only say where the function went."
 }
