@@ -4483,3 +4483,17 @@ body.inperson-anzeige.inperson-gezeigt-gross .inperson-monitor-journal.ist-gross
   border-radius: 8px;
   background: rgb(212 175 55 / 14%);
 }
+
+/*
+ * Die Reiter der Szenenkonfiguration brechen um, statt seitlich zu scrollen.
+ * Mit dem Reiter „In-Person“ und denen anderer Module passen sie nicht mehr in
+ * eine Zeile, und Foundry legt die Leiste auf `nowrap`: Der Rest lag rechts
+ * außerhalb hinter einer eigenen Scrollleiste (Ninjo, 02.12.2026: „finde doof,
+ * dass man hier oben scrollen muss“). Nur dieses Fenster, nur die Anordnung;
+ * die Reiter selbst bleiben, wie jedes Modul sie anlegt.
+ */
+.application.scene-config > .window-content > nav.tabs.sheet-tabs {
+  flex-wrap: wrap;
+  overflow-x: visible;
+  row-gap: 0;
+}
