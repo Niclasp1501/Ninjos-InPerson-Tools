@@ -4,6 +4,35 @@
 > the people who get offered an update in the Foundry catalogue, and most of
 > them do not read German. Older entries stay as they are.
 
+## 14.2612.1 - 2026-12-03
+
+- **The scene configuration tabs wrap onto a second row.** With the
+  In-Person tab and the tabs of other modules they no longer fit on one
+  line, and Foundry hid the rest behind a horizontal scroll bar. Only the
+  arrangement changes; every module's tab stays as it is.
+- **Cleaner wording.** The last dashes in the German and English texts,
+  among them the welcome window and the sheet view hints, are replaced by
+  the punctuation they actually mean.
+
+### Premium
+
+In-Person Tools Premium 14.2612.1 came out alongside this version:
+
+- **Intro, then loop.** Picture and sound in step can play a scene's video
+  once as an intro and then hand over to a loop video, or keep the last
+  frame gently moving with a slow zoom, a slow pan or a breathing light.
+  Videos wait until every screen starts together.
+- **Repeat a section of a track.** In the soundscape, a music track can play
+  its opening and then repeat a section you set on its waveform, without a
+  gap. A scene with picture and sound in step starts its soundscape together
+  with the film.
+- **Late screens join in place.** A screen that loads or reloads the scene
+  later starts picture and music where the others are, and the sound route
+  can now be changed right in the scene tab.
+
+Premium add-ons are available to patrons at
+[patreon.com/ninjosforge](https://www.patreon.com/ninjosforge).
+
 ## 14.2611.83 - 2026-11-22
 
 - **Players are listed by their character.** When you show a page, bring
