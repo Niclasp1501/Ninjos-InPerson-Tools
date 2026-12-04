@@ -4,15 +4,27 @@
 > the people who get offered an update in the Foundry catalogue, and most of
 > them do not read German. Older entries stay as they are.
 
-## Unreleased
+## 14.2612.2 - 2026-12-04
 
 - **English and German only for now.** The French, Spanish, Brazilian
-  Portuguese, Italian, Polish, Russian, Czech and Dutch texts were made with
-  the help of an AI and are taken out to follow Foundry's rules for AI
-  translations. Clients set to one of these languages show the English
-  texts. Native speakers who would like the module in their language can
-  get in touch through an issue on GitHub or on Discord (n1nj0); a
-  translation they have looked over comes back.
+  Portuguese, Italian, Polish, Russian, Czech and Dutch translations were
+  made with the help of an AI. Under section 4.1 of Foundry's AI policy a
+  translation has to be reviewed by a fluent speaker before it ships, so
+  they now wait on the branch `translations-unreviewed`. Clients set to one
+  of these languages show the English texts. If you speak one of them
+  fluently, look over its file there and get in touch through an issue, a
+  pull request or on Discord with n1nj0; after that review it comes back.
+- **The welcome window and the README say it right.** The core modules are
+  free and stay free. On Patreon you support my work and get the premium
+  modules with great extras on top.
+
+### Premium
+
+In-Person Tools Premium 14.2612.2 came out alongside this version and
+likewise ships English and German only.
+
+Premium add-ons are available to patrons at
+[patreon.com/ninjosforge](https://www.patreon.com/ninjosforge).
 
 ## 14.2612.1 - 2026-12-03
 
