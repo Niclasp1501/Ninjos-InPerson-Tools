@@ -220,14 +220,18 @@ The quickest way to report a problem is an issue on GitHub.
 
 ### Languages
 
-The module speaks English and German. Up to version 14.2612.1 it also came in French, Spanish,
-Brazilian Portuguese, Italian, Polish, Russian, Czech and Dutch. Those eight translations were made
-with the help of an AI, and to follow Foundry's rules for AI translations they are out of the module
-for now. Anyone using one of these languages sees the English texts.
+The module speaks English and German. Translations into French, Spanish, Brazilian Portuguese,
+Italian, Polish, Russian, Czech and Dutch exist as well, made with the help of an AI. They are kept
+on the branch [`translations-unreviewed`](https://github.com/Niclasp1501/Ninjos-InPerson-Tools/tree/translations-unreviewed/lang)
+and are not part of the module for now: Foundry's
+[AI policy](https://foundryvtt.com/article/ai-policy/) (section 4.1) asks that a translation is
+reviewed before publication by someone who speaks the language fluently. Until then, anyone using
+one of these languages sees the English texts.
 
-If you are a native speaker and would like the module in your language, get in touch: open an
-[issue on GitHub](https://github.com/Niclasp1501/Ninjos-InPerson-Tools/issues) or write to me on
-Discord (n1nj0). Once you have looked over the translation, it comes back.
+If you speak one of them fluently and would like the module in your language, look over its file
+on that branch and get in touch through an
+[issue or a pull request](https://github.com/Niclasp1501/Ninjos-InPerson-Tools/issues), or on
+Discord with n1nj0. After that review, the language comes back.
 
 ---
 
@@ -458,23 +462,27 @@ Fehler meldest du am schnellsten über ein Issue auf GitHub.
 
 ### Sprachen
 
-Das Modul spricht Deutsch und Englisch. Bis zur Version 14.2612.1 lag es außerdem auf Französisch,
-Spanisch, brasilianischem Portugiesisch, Italienisch, Polnisch, Russisch, Tschechisch und
-Niederländisch vor. Diese acht Übersetzungen sind mit Hilfe einer KI entstanden, und um Foundrys
-Regeln für KI-Übersetzungen einzuhalten, sind sie vorerst aus dem Modul genommen. Wer eine dieser
-Sprachen eingestellt hat, sieht die englischen Texte.
+Das Modul spricht Deutsch und Englisch. Übersetzungen ins Französische, Spanische, brasilianische
+Portugiesisch, Italienische, Polnische, Russische, Tschechische und Niederländische gibt es auch,
+entstanden mit Hilfe einer KI. Sie liegen auf dem Zweig
+[`translations-unreviewed`](https://github.com/Niclasp1501/Ninjos-InPerson-Tools/tree/translations-unreviewed/lang)
+und gehören vorerst nicht zum Modul: Nach Foundrys
+[KI-Richtlinie](https://foundryvtt.com/article/ai-policy/) (Abschnitt 4.1) muss eine Übersetzung vor
+der Veröffentlichung von jemandem geprüft sein, der die Sprache fließend spricht. Bis dahin sieht,
+wer eine dieser Sprachen eingestellt hat, die englischen Texte.
 
-Sprichst du eine dieser Sprachen als Muttersprache und möchtest das Modul darin benutzen, melde dich
-gern: über ein [Issue auf GitHub](https://github.com/Niclasp1501/Ninjos-InPerson-Tools/issues) oder
-auf Discord (n1nj0). Sobald du die Übersetzung durchgesehen hast, kommt sie zurück.
+Sprichst du eine davon fließend und möchtest das Modul in deiner Sprache, dann sieh dir ihre Datei
+auf diesem Zweig an und melde dich über ein
+[Issue oder einen Pull Request](https://github.com/Niclasp1501/Ninjos-InPerson-Tools/issues) oder auf
+Discord bei n1nj0. Nach dieser Prüfung kommt die Sprache zurück.
 
 ---
 
 ## Support / Unterstützen
 
-The modules are free and stay free. If they help your group, you can support my work on [Patreon](https://www.patreon.com/ninjosforge) and get premium add-ons in return. What you get there is on the [premium page of Ninjo's Forge](https://ninjos-forge.web.app/en/premium).
+The core modules are free and stay free. On [Patreon](https://www.patreon.com/ninjosforge) you support my work and get the premium modules with great extras on top. What you get there is on the [premium page of Ninjo's Forge](https://ninjos-forge.web.app/en/premium).
 
-Die Module sind kostenlos und bleiben es. Wenn sie deiner Runde helfen, kannst du meine Arbeit auf [Patreon](https://www.patreon.com/ninjosforge) unterstützen und bekommst Premium-Erweiterungen dazu. Was es dort gibt, steht auf der [Premium-Seite der Forge](https://ninjos-forge.web.app/premium).
+Die Grundmodule sind kostenlos und bleiben es. Auf [Patreon](https://www.patreon.com/ninjosforge) unterstützt du meine Arbeit und bekommst die Premium-Module mit tollen Erweiterungen dazu. Was es dort gibt, steht auf der [Premium-Seite der Forge](https://ninjos-forge.web.app/premium).
 
 Thank you to the [Legends](https://ninjos-forge.web.app/en/legends) who support these modules on Patreon at the highest tier: **AaronShep**.
 
