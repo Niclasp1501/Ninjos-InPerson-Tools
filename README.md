@@ -218,6 +218,17 @@ on first for players sitting next to you, so you notice straight away if somethi
 
 The quickest way to report a problem is an issue on GitHub.
 
+### Languages
+
+The module speaks English and German. Up to version 14.2612.1 it also came in French, Spanish,
+Brazilian Portuguese, Italian, Polish, Russian, Czech and Dutch. Those eight translations were made
+with the help of an AI, and to follow Foundry's rules for AI translations they are out of the module
+for now. Anyone using one of these languages sees the English texts.
+
+If you are a native speaker and would like the module in your language, get in touch: open an
+[issue on GitHub](https://github.com/Niclasp1501/Ninjos-InPerson-Tools/issues) or write to me on
+Discord (n1nj0). Once you have looked over the translation, it comes back.
+
 ---
 
 ## 🇩🇪 Deutsch
@@ -444,6 +455,18 @@ Schalte sie am besten zuerst für Spieler ein, neben denen du sitzt, dann siehst
 etwas hakt.
 
 Fehler meldest du am schnellsten über ein Issue auf GitHub.
+
+### Sprachen
+
+Das Modul spricht Deutsch und Englisch. Bis zur Version 14.2612.1 lag es außerdem auf Französisch,
+Spanisch, brasilianischem Portugiesisch, Italienisch, Polnisch, Russisch, Tschechisch und
+Niederländisch vor. Diese acht Übersetzungen sind mit Hilfe einer KI entstanden, und um Foundrys
+Regeln für KI-Übersetzungen einzuhalten, sind sie vorerst aus dem Modul genommen. Wer eine dieser
+Sprachen eingestellt hat, sieht die englischen Texte.
+
+Sprichst du eine dieser Sprachen als Muttersprache und möchtest das Modul darin benutzen, melde dich
+gern: über ein [Issue auf GitHub](https://github.com/Niclasp1501/Ninjos-InPerson-Tools/issues) oder
+auf Discord (n1nj0). Sobald du die Übersetzung durchgesehen hast, kommt sie zurück.
 
 ---
 

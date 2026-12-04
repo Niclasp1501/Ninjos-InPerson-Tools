@@ -4,6 +4,16 @@
 > the people who get offered an update in the Foundry catalogue, and most of
 > them do not read German. Older entries stay as they are.
 
+## Unreleased
+
+- **English and German only for now.** The French, Spanish, Brazilian
+  Portuguese, Italian, Polish, Russian, Czech and Dutch texts were made with
+  the help of an AI and are taken out to follow Foundry's rules for AI
+  translations. Clients set to one of these languages show the English
+  texts. Native speakers who would like the module in their language can
+  get in touch through an issue on GitHub or on Discord (n1nj0); a
+  translation they have looked over comes back.
+
 ## 14.2612.1 - 2026-12-03
 
 - **The scene configuration tabs wrap onto a second row.** With the

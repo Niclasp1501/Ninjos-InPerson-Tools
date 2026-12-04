@@ -123,9 +123,20 @@ for (const [code, table] of Object.entries(locales)) {
   if (unused.length) warn(`${code}: ${unused.length} keys are never used: ${unused.slice(0, 5).join(", ")}`);
 }
 
-// Since 14.2611.80 the module has the same ten languages as FANG. Every one is
-// held against English: the same keys, and the same {placeholders} in each text,
-// or a player reads a raw key or an empty gap.
+// The module ships German and English only. The eight machine translations
+// (cs, es, fr, it, nl, pl, pt-BR, ru) were taken out under Foundry's rules for
+// AI translations; they stay in the Git history and come back one by one once
+// a native speaker has reviewed them. Such a return goes into this list too, so
+// a language file can neither go missing nor slip in unlisted.
+const SHIPPED = ["de", "en"];
+const listed = (manifest.languages ?? []).map(l => l.lang).sort();
+if (listed.join() !== [...SHIPPED].sort().join()) fail(`languages lists ${listed.join(", ")}, expected ${SHIPPED.join(", ")}`);
+else ok(`languages: ${SHIPPED.join(", ")}`);
+const stray = listDir("lang").filter(f => f.endsWith(".json") && !(manifest.languages ?? []).some(l => l.path === f));
+if (stray.length) fail(`language files not listed in module.json: ${stray.join(", ")}`);
+
+// Every language is held against English: the same keys, and the same
+// {placeholders} in each text, or a player reads a raw key or an empty gap.
 const placeholders = text => [...String(text).matchAll(/\{[a-zA-Z]+\}/g)].map(m => m[0]).sort().join();
 if (locales.en) {
   for (const [code, table] of Object.entries(locales)) {
