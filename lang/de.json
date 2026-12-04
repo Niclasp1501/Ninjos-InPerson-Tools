@@ -341,7 +341,7 @@
   "INPERSON.Willkommen.Spaeter": "Später",
   "INPERSON.Willkommen.Untertitel": "Werkzeuge für den echten Spieltisch",
   "INPERSON.Willkommen.ForgeZeile": "Alle Module, Anleitungen und deutschen Übersetzungen an einem Ort: Modulseite öffnen",
-  "INPERSON.Willkommen.PatreonZeile": "Die Module sind kostenlos und bleiben es. Auf Patreon kannst du meine Arbeit unterstützen und bekommst Premium-Erweiterungen dazu.",
+  "INPERSON.Willkommen.PatreonZeile": "Die Grundmodule sind kostenlos und bleiben es. Auf Patreon unterstützt du meine Arbeit und bekommst die Premium-Module mit tollen Erweiterungen dazu.",
   "INPERSON.Clock.Field.Sky": "Sonnen- und Mondbogen",
   "INPERSON.Clock.Field.SkyHint": "Zeigt, wo Sonne oder Mond gerade stehen, mit Mondphase. Wird aus dem Weltkalender gerechnet; ohne Angaben dort fällt er auf 06:00/18:00 zurück.",
   "INPERSON.Clock.SunTimes": "Sonne: {up} auf, {down} unter",

@@ -341,7 +341,7 @@
   "INPERSON.Willkommen.Spaeter": "Later",
   "INPERSON.Willkommen.Untertitel": "Tools for playing around a real table",
   "INPERSON.Willkommen.ForgeZeile": "Every module, its documentation and the German translations in one place: open the module page",
-  "INPERSON.Willkommen.PatreonZeile": "The modules are free and stay free. On Patreon you can support my work and get premium add-ons in return.",
+  "INPERSON.Willkommen.PatreonZeile": "The core modules are free and stay free. On Patreon you support my work and get the premium modules with great extras on top.",
   "INPERSON.Clock.Field.Sky": "Sun and moon arc",
   "INPERSON.Clock.Field.SkyHint": "Shows where the sun or moon stands right now, with the moon's phase. Computed from the world calendar; without those figures it falls back to 06:00/18:00.",
   "INPERSON.Clock.SunTimes": "Sun: up {up}, down {down}",
